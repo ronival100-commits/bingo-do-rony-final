@@ -1,0 +1,15 @@
+nohup: ignoring input
+[2025-07-12 08:38:44 -0400] [38536] [INFO] Starting gunicorn 23.0.0
+[2025-07-12 08:38:44 -0400] [38536] [INFO] Listening at: http://0.0.0.0:5000 (38536)
+[2025-07-12 08:38:44 -0400] [38536] [INFO] Using worker: sync
+[2025-07-12 08:38:44 -0400] [38537] [INFO] Booting worker with pid: 38537
+[2025-07-12 11:15:37 -0400] [38536] [CRITICAL] WORKER TIMEOUT (pid:38537)
+[2025-07-12 11:15:38 -0400] [38537] [INFO] Worker exiting (pid: 38537)
+[2025-07-12 11:15:38 -0400] [38536] [ERROR] Worker (pid:38537) exited with code 1
+[2025-07-12 11:15:38 -0400] [38536] [ERROR] Worker (pid:38537) exited with code 1.
+[2025-07-12 11:15:38 -0400] [41765] [INFO] Booting worker with pid: 41765
+[2025-07-12 22:42:33 -0400] [38536] [CRITICAL] WORKER TIMEOUT (pid:41765)
+[2025-07-12 22:42:34 -0400] [41765] [INFO] Worker exiting (pid: 41765)
+[2025-07-12 22:42:35 -0400] [38536] [ERROR] Worker (pid:41765) exited with code 1
+[2025-07-12 22:42:35 -0400] [38536] [ERROR] Worker (pid:41765) exited with code 1.
+[2025-07-12 22:42:35 -0400] [42888] [INFO] Booting worker with pid: 42888
